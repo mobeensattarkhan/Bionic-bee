@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobeen Ali — Full-Stack Developer & Digital Growth Specialist</title>
+  <meta name="description" content="Mobeen Ali is a Full-Stack Web Developer and Digital Growth Specialist building modern, high-performing websites and e-commerce solutions for businesses and brands.">
+  <meta name="theme-color" content="#dfac38">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Top Scroll Progress Indicator -->
+  <div class="scroll-progress-bar" id="progressBar"></div>
+
+  <!-- Telemetry Preloader -->
+  <div id="loader">
+    <div class="loader-badge">INITIALIZING PORTFOLIO</div>
+    <div class="loader-text" id="loaderText">LOADING ASSETS 0%</div>
+    <div class="loader-bar-container">
+      <div class="loader-bar-fill" id="loaderBar"></div>
+    </div>
+  </div>
+
+  <!-- Background Canvas Engine -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- 80px Grid Overlay Texture -->
+  <div class="grid-overlay"></div>
+
+  <!-- Fixed Header Navigation Bar -->
+  <header class="navbar">
+    <a href="#hero" class="nav-brand" id="nav-brand-link">
+      <span class="brand-dot"></span>
+      <span>MOBEEN ALI</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#hero" id="nav-hero" class="active">ABOUT</a></li>
+      <li><a href="#services" id="nav-services">SERVICES</a></li>
+      <li><a href="#approach" id="nav-approach">APPROACH</a></li>
+      <li><a href="#contact" id="nav-contact">CONNECT</a></li>
+    </ul>
+  </header>
+
+  <!-- Main Scrollable Content Container -->
+  <main class="main-content">
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 1: ABOUT ME (HERO)
+         ═══════════════════════════════════════════ -->
+    <section id="hero" class="content-section">
+      <div class="side-split-layout">
+        <!-- Left Docked Overview Block -->
+        <div class="side-column left-dock">
+          <div class="hero-header">
+            <span class="tag-label">PORTFOLIO // ABOUT ME</span>
+            <h1 class="hero-title">BUILDING DIGITAL EXPERIENCES THAT HELP BUSINESSES GROW</h1>
+            <p class="hero-subtitle">
+              I'm <strong>Mobeen Ali</strong>, a Full-Stack Web Developer and Digital Growth Specialist with extensive experience in building modern, high-performing websites and e-commerce solutions for businesses and brands.
+            </p>
+          </div>
+          <div class="side-block-item">
+            <span class="tag-label">MY FOCUS</span>
+            <p class="block-text">My work combines web development, e-commerce, UI/UX, SEO, and digital marketing to create websites that are visually professional, performance-driven, and focused on real business results.</p>
+          </div>
+          <div class="scroll-cue" id="scroll-cue">
+            <svg class="scroll-cue-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M12 5v14M19 12l-7 7-7-7"/>
+            </svg>
+            <span>SCROLL TO EXPLORE</span>
+          </div>
+        </div>
+
+        <!-- Middle 60%+ Protection Gap (Canvas Visibility Zone) -->
+        <div class="center-gap"></div>
+
+        <!-- Right Docked Specialization Block -->
+        <div class="side-column right-dock">
+          <div class="side-block-item">
+            <span class="tag-label">TECH STACK</span>
+            <h2 class="block-title">CORE TECHNOLOGIES</h2>
+            <p class="block-text">
+              WordPress, WooCommerce, Shopify, React, and modern web technologies — turning ideas into reliable digital products.
+            </p>
+          </div>
+          <div class="metric-stat-item">
+            <div class="stat-label">EXPERIENCE LEVEL</div>
+            <div class="stat-value">FULL-STACK</div>
+            <div class="stat-desc">Development + Digital Marketing</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 2: SERVICES
+         ═══════════════════════════════════════════ -->
+    <section id="services" class="content-section">
+      <div class="side-split-layout">
+        <!-- Left Docked Services -->
+        <div class="side-column left-dock">
+          <div class="section-badge">01 // SERVICES</div>
+          <div class="side-block-item">
+            <span class="tag-label">DEVELOPMENT</span>
+            <h2 class="block-title">WEB & E-COMMERCE</h2>
+            <p class="block-text">
+              WordPress & WooCommerce websites, Shopify stores & custom development, custom React web applications, landing pages & conversion-focused websites.
+            </p>
+          </div>
+          <div class="side-block-item">
+            <span class="tag-label">DESIGN</span>
+            <h2 class="block-title">UI/UX & RESPONSIVE</h2>
+            <p class="block-text">
+              UI/UX implementation, responsive design across all devices, and performance-optimized interfaces built for real-world usage.
+            </p>
+          </div>
+        </div>
+
+        <!-- Middle 60%+ Protection Gap -->
+        <div class="center-gap"></div>
+
+        <!-- Right Docked Services -->
+        <div class="side-column right-dock">
+          <div class="side-block-item">
+            <span class="tag-label">GROWTH</span>
+            <h2 class="block-title">SEO & DIGITAL MARKETING</h2>
+            <p class="block-text">
+              SEO and website optimization, Google, Meta & TikTok advertising, website performance & technical optimization.
+            </p>
+          </div>
+          <div class="side-block-item">
+            <span class="tag-label">AUTOMATION</span>
+            <h2 class="block-title">AI & WORKFLOWS</h2>
+            <p class="block-text">
+              Business automation and AI-powered workflows that streamline operations, boost efficiency, and unlock scalable growth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 3: APPROACH
+         ═══════════════════════════════════════════ -->
+    <section id="approach" class="content-section">
+      <div class="side-split-layout">
+        <!-- Left Docked Approach Details -->
+        <div class="side-column left-dock">
+          <div class="section-badge">02 // MY APPROACH</div>
+          <div class="side-block-item">
+            <span class="tag-label">PHILOSOPHY</span>
+            <h2 class="block-title">MORE THAN JUST LOOKS</h2>
+            <p class="block-text">
+              I believe a great website should do more than simply look good. It should be fast, responsive, easy to use, optimized for search engines, and designed around the business goal.
+            </p>
+          </div>
+          <div class="metric-stat-item">
+            <div class="stat-label">METHODOLOGY</div>
+            <div class="stat-value">BUSINESS-FIRST</div>
+            <div class="stat-desc">Understand the business, then build the solution</div>
+          </div>
+        </div>
+
+        <!-- Middle 60%+ Protection Gap -->
+        <div class="center-gap"></div>
+
+        <!-- Right Docked Approach Block -->
+        <div class="side-column right-dock">
+          <div class="side-block-item">
+            <span class="tag-label">STRATEGY</span>
+            <h2 class="block-title">DESIGN + TECHNOLOGY + MARKETING</h2>
+            <p class="block-text">
+              I focus on understanding the client's business first, then building a solution that seamlessly combines design, technology, and marketing for maximum impact.
+            </p>
+          </div>
+          <div class="metric-stat-item">
+            <div class="stat-label">DELIVERY</div>
+            <div class="stat-value">END-TO-END</div>
+            <div class="stat-desc">From concept to launch and beyond</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SECTION 4: CONNECT / WHY WORK WITH ME
+         ═══════════════════════════════════════════ -->
+    <section id="contact" class="content-section">
+      <div class="side-split-layout">
+        <!-- Left Docked CTA -->
+        <div class="side-column left-dock">
+          <div class="section-badge">03 // WHY WORK WITH ME</div>
+          <div class="side-block-item">
+            <span class="tag-label">VALUE</span>
+            <h2 class="block-title">TECHNICAL SKILL MEETS BUSINESS THINKING</h2>
+            <p class="block-text">
+              I bring both technical development skills and business-focused thinking to every project. Whether you need a professional company website, a WooCommerce store, a Shopify solution, a custom React application, or help growing your online presence.
+            </p>
+          </div>
+          <div class="metric-stat-item">
+            <div class="stat-label">PLATFORMS</div>
+            <div class="stat-value">WORDPRESS / SHOPIFY / REACT</div>
+            <div class="stat-desc">Multi-platform expertise</div>
+          </div>
+        </div>
+
+        <!-- Middle 60%+ Protection Gap -->
+        <div class="center-gap"></div>
+
+        <!-- Right Docked CTA Block -->
+        <div class="side-column right-dock">
+          <div class="side-block-item cta-card">
+            <span class="tag-label">LET'S CONNECT</span>
+            <h2 class="block-title">READY TO BUILD SOMETHING GREAT?</h2>
+            <p class="block-text">
+              Let's build something that looks great, performs well, and delivers real value for your business.
+            </p>
+            <a href="mailto:hello@mobeenali.com" class="cta-button" id="cta-email">GET IN TOUCH</a>
+          </div>
+          <div class="metric-stat-item">
+            <div class="stat-label">SERVICES INCLUDE</div>
+            <div class="stat-value">IDEA → EXECUTION</div>
+            <div class="stat-desc">Full project lifecycle management</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-left">
+      <span class="footer-brand">MOBEEN ALI</span> // FULL-STACK DEVELOPER & DIGITAL GROWTH SPECIALIST
+    </div>
+    <div class="footer-right">
+      &copy; 2026 // ALL RIGHTS RESERVED
+    </div>
+  </footer>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
